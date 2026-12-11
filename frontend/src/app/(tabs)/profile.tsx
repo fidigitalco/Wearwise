@@ -1,6 +1,6 @@
 import Constants from 'expo-constants';
 import { router, useFocusEffect } from 'expo-router';
-import { Bookmark, ChevronRight, Compass, Crown, Globe, Lock, LogOut, Palette, Ruler, Search, Sparkles, Trash } from 'lucide-react-native';
+import { Bookmark, ChevronRight, Compass, Crown, Globe, Lock, LogOut, Palette, Ruler, Search, Send, Sparkles, Trash } from 'lucide-react-native';
 import { useCallback, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -12,6 +12,7 @@ import { useAuth } from '../../lib/auth';
 import { useI18n, useLabel, type Lang } from '../../lib/i18n';
 import { rgbCss, useMeta } from '../../lib/meta';
 import { formatPrice, PRICING } from '../../lib/pricing';
+import { openTelegramSupport, TELEGRAM_SUPPORT_URL } from '../../lib/support';
 import { errorMessage, getStats } from '../../services/api';
 import { gutter, space, type, useTheme } from '../../theme';
 import type { Stats, User } from '../../types';
@@ -143,6 +144,10 @@ export default function MyStyleScreen() {
           <Row icon={<Bookmark size={20} color={t.text} strokeWidth={1.6} />} title={s.profile.saved} onPress={() => router.push('/saved')} />
           <Row icon={<Search size={20} color={t.text} strokeWidth={1.6} />} title={s.profile.search} onPress={() => router.push('/search')} />
           <Row icon={<Compass size={20} color={t.text} strokeWidth={1.6} />} title={s.profile.howItWorks} onPress={() => router.push('/tour')} />
+          {TELEGRAM_SUPPORT_URL ? (
+            <Row icon={<Send size={20} color={t.text} strokeWidth={1.6} />} title={s.profile.telegramSupport}
+              onPress={() => openTelegramSupport().catch(() => {})} />
+          ) : null}
         </Section>
 
         <Section title={s.profile.settings}>

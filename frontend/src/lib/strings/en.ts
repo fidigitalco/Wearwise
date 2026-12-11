@@ -540,6 +540,7 @@ export const en = {
   },
   profile: {
     howItWorks: 'How WearWise works',
+    telegramSupport: 'Telegram support',
     title: 'Profile',
     edit: 'Edit profile',
     preferredStyles: 'Preferred styles',

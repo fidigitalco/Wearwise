@@ -44,6 +44,7 @@ npx expo start --lan
 Open it in Expo Go (the store version supports SDK 58) on a phone on the same Wi-Fi; the app finds the backend on the Mac's LAN IP at :8000.
 If the phone cannot reach it, allow incoming connections for Python and node in the macOS firewall.
 For tunnel mode or a remote server, set `EXPO_PUBLIC_API_BASE_URL` (see `.env.example`).
+`EXPO_PUBLIC_TELEGRAM_BOT_USERNAME` (bot username, no "@") shows a "Telegram support" row in Profile; empty hides it.
 
 **Admin panel** (http://localhost:3002, Next.js, same design as the SaveDo admin):
 

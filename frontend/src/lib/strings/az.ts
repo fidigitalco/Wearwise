@@ -541,6 +541,7 @@ export const az: Strings = {
   },
   profile: {
     howItWorks: 'WearWise necə işləyir',
+    telegramSupport: 'Telegram dəstək',
     title: 'Profil',
     edit: 'Profili dəyiş',
     preferredStyles: 'Sevdiyin üslublar',
