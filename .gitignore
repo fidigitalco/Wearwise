@@ -1,2 +1,11 @@
 .DS_Store
 .env
+
+# Video tools: external repos cloned locally, not part of WearWise (see VIDEO_TOOLS.md)
+/remotion/
+/generative-media-skills/
+/video-renderer/node_modules/
+/video-renderer/out/
+*.p8
+*.jks
+*.keystore
